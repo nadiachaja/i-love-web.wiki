@@ -14,3 +14,8 @@ Brief History Voice Recognition
 Het verandert hoe mensen dingen zoeken
 
 Hij is verder gegaan en heeft toen Alva gemaakt 
+
+Bij Alva heeft hij feedback toegepast 
+- Idling: rustig 
+- Listening: bewegen
+- responding: veel bewegen 
