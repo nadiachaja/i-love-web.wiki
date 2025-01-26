@@ -9,3 +9,6 @@ Ook vind hij het leuk om klokken te maken en die ook voor screenreaders te gebru
 
 Hij heeft ook deze pagina gemaakt waar als je erdoorheen scrollt dingen aan flippen [flipping things ](https://vasilis.nl/flipping-things/)
 
+Maak leuke en onzinnige dingen en wees creatief. 
+Let goed op dat de toegankelijkheid niet alleen in theorie is, maar ook in de praktijk. 
+
