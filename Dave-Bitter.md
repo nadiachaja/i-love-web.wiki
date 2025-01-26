@@ -13,7 +13,8 @@ Brief History Voice Recognition
 
 Het verandert hoe mensen dingen zoeken
 
-Hij is verder gegaan en heeft toen Alva gemaakt 
+Hij is verder gegaan en heeft toen Alva gemaakt.
+Hij heeft laten zien hoe hij het gebouwd had en hoe het werkte.
 
 Bij Alva heeft hij feedback toegepast 
 - Idling: rustig 
