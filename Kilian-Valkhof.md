@@ -39,17 +39,17 @@ vrije tijd werken aan polypane kijken wat ik nodig had en dat in polypane gebrui
 - niet meer gratis 
 - veel gekopieerd 
 
-elke maand nieuwe dingen 
-veel feedback te vragen ook denken wat mensen graag zouden willen 
-toegankelijk belangrijker
-design laten zien met grid 
-het controleren op toegankelijkheid 
-niet alles is serieus, maar het is wel leuk 
+- elke maand nieuwe dingen 
+- veel feedback te vragen ook denken wat mensen graag zouden willen 
+- toegankelijk belangrijker
+- design laten zien met grid 
+- het controleren op toegankelijkheid 
+- niet alles is serieus, maar het is wel leuk 
 
-api voor polypane ingebouwd
-veel aan het design gewerkt 
+- api voor polypane ingebouwd
+- veel aan het design gewerkt 
 
-6 jaar iedere maand nieuwe versie 
+- 6 jaar iedere maand nieuwe versie 
 
 technieken polypane
 - Electron 
@@ -58,11 +58,11 @@ technieken polypane
 - communicatie (react state, inter process communication (ipc), message bus, message ports, chrome devtools protocol)
 
 
-side-projects (belangrijk)
-fixa11y.com 
-superposition.design  
-polypane.cloud 
-polypane go voor ipad
+- side-projects (belangrijk)
+- fixa11y.com 
+- superposition.design  
+- polypane.cloud 
+- polypane go voor ipad
 
 
 polypane is in de zomer 10 jaar oud 
