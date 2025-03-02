@@ -71,4 +71,4 @@
 - 1pnt. Ik heb dit gedaan alleen weet ik niet helemaal wat ik doe 
 
 **25. Ik kan formulier data die is ge-POST door middelvan een POST of PATCH HTTP request opslaan in de REST API**
-- 0pnt. Ik heb dit niet toegepast
+- 1pnt. Ik heb dit gedaan, maar ik snap het niet helemaal
