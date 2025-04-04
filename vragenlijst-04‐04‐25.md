@@ -14,13 +14,16 @@
 🍗 3 pnt
 
 6. Ik heb een strategie voor debuggen inNodeJS.
-🫣 1 pnt
+🫣 1 pnt 
+
+- [console.log](https://github.com/nadiachaja/the-web-is-for-everyone-interactive-functionality/blob/main/server.js#L190)
 
 7. Ik kan uitleggen wat Express.js doet en waarom het nodig is om met NodeJS een website te bouwen.
 🤓 2 pnt
 
 8. Ik weet wat routes zijn en kan zelf een nieuwe route aanmaken.
 🍗 3 pnt
+- [app.get](https://github.com/nadiachaja/the-web-is-for-everyone-interactive-functionality/blob/main/server.js#L77-L88)
 
 9. Ik weet wat request en response argumenten zijn ineen functie voor het laden van data.
 🤓 2 pnt
@@ -33,9 +36,11 @@
 
 12. Ik weet hoe ik data naar Liquid verstuur om dit te gebruiken bij het renderen van een pagina.
 🍗 3 pnt
+- [renderen](https://github.com/nadiachaja/the-web-is-for-everyone-interactive-functionality/blob/main/views/index.liquid#L1) van pagina 
 
 13. Ik weet hoe ik Liquid filters toe kan passen en waar ik kan vinden hoe die werken.
 🤓 2 pnt
+- [filter](https://github.com/nadiachaja/the-web-is-for-everyone-interactive-functionality/blob/main/views/partials/card.liquid#L28)
 
 14. Ik heb een nieuwe route gemaakt en nieuwe data meegegeven aan een Liquid view.
 🍗 3 pnt
@@ -73,6 +78,6 @@
 25. Ik kan formulier data die is ge-POST door middelvan een POST of PATCH HTTP request opslaan in de REST API.
 🤓 2 pnt
 
-/75 pnt
+50/75 pnt
 
 
