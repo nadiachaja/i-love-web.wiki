@@ -63,3 +63,7 @@
 - 🫣 0 pnt
 1. Ik weet hoe ik verschillende vormen van feature detection in kan zetten in HTML, in CSS en in client-side JS
 - 😅 1 pnt
+
+
+
+/75 pnt
