@@ -18,7 +18,7 @@
 - 🤓 2 pnt
 8. Ik kan met een client-side fetch een werkend formulier verrijken
 - 🤓 2 pnt
-[client-side](https://github.com/nadiachaja/proof-of-concept/blob/main/views/detail.liquid#L123)
+- [client-side](https://github.com/nadiachaja/proof-of-concept/blob/main/views/detail.liquid#L123)
 9. Ik kan multi-page en single-page view transitions inzetten en aanpassen
 - 🤓 2 pnt
 - [multi-page](https://github.com/nadiachaja/proof-of-concept/blob/main/public/styles.css#L724-L726)
