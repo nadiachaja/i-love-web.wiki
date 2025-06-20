@@ -38,15 +38,15 @@
 [foreach](https://github.com/nadiachaja/proof-of-concept/blob/main/server.js#L28)
 [array](https://github.com/nadiachaja/proof-of-concept/blob/main/server.js#L23)
 1. Ik weet wat geavanceerdere concepten in JavaScript zijn, zoals closures, promises, callbacks, scope en de event loop
-- 🫣 1 pnt
+- 😅 1 pnt
 1. Ik kan via GitHub met feature branches werken, pull requests aanmaken, reviewen en mergen
 -🍗 3 pnt
 [pull request](https://github.com/vsheo/pleasurable-ui/pull/94)
 1. Ik weet hoe ik formulieren pro-actief kan valideren met client-side code
-- 🫣 1 pnt
+- 😅 1 pnt
 [client-side ](https://github.com/nadiachaja/proof-of-concept/blob/main/views/detail.liquid#L123-L222)
 1. Ik weet de eerste regel van ARIA, en wat dat betekent voor hoe ik HTML schrijf
-- 🫣 1 pnt
+- 😅 1 pnt
 1. Ik weet wat layout shifts zijn, door wat ze veroorzaakt worden, hoe ik ze kan meten en hoe ik ze kan oplossen
 - 🤓 2 pnt
 1. Ik weet wat de Core Web Vitals zijn, hoe ik die kan meten, en hoe ik de cijfers moet interpreteren
@@ -60,6 +60,6 @@
 - 🤓 2 pnt
 [confetti](https://github.com/nadiachaja/proof-of-concept/blob/main/views/detail.liquid#L170-L212)
 1. Ik kan scroll-driven animations inzetten om de UI beter te maken
-- 🫣 1 pnt
+- 🫣 0 pnt
 1. Ik weet hoe ik verschillende vormen van feature detection in kan zetten in HTML, in CSS en in client-side JS
-- 🫣 1 pnt
+- 😅 1 pnt
