@@ -23,7 +23,9 @@ impact
 - low
 - medium 
 - high
-
+<br>
+<img src="https://github.com/user-attachments/assets/28adbee2-0bcc-4b52-b062-2569aa870c85" width="300" height="350" alt="">
+<br>
 progress over perfection 
 - kleine stapje maken ook verschil 
 
@@ -39,9 +41,8 @@ wat kunnen wij doen
 - mobile 
 
 
-
 elimination vs offsetting 
-- 
+
 
 Hoe?
 1 make smaller webpages (2011: 467kb -  2025: 2678kb) Danny van Kooten testen hoeveel co2 minder is als je iets weg haalt 
@@ -50,13 +51,16 @@ SWDM
 - data tranfer
 - carbon intensity 
 co2.js kan je inschatten hoeveel co2 je website geeft 
-green web host
-
+green web host <br>
+<img src="https://github.com/user-attachments/assets/d96f9011-543f-45f8-90bd-c061efa2e077" width="300" height="350" alt="">
+<br>
 niet zoveel img gebruiken (zo min mogelijk img)
 - blur or blurparts
 - remove some background
 - simplify img
 - use img compression 
+<img src="https://github.com/user-attachments/assets/8668d4db-39df-4101-86ac-ca0f18eddaff" width="300" height="350" alt="">
+
 
 js 
 - target hoeveel js is wilt gebruiken 
@@ -71,6 +75,9 @@ WSG
 - 4.1
 - 5.4
 - 3.12
+<br>
+<img src="https://github.com/user-attachments/assets/f398037d-4a39-47b4-9dd1-39d391eb63d1" width="300" height="350" alt="">
+
 
 meer mensen probleem dan tech probleem 
 
@@ -131,9 +138,13 @@ print styles
 - projectwallece.com 
 - wakamainfontdue
 
+<br>
+<br>
+<img src="https://github.com/user-attachments/assets/f2dd9b6a-1bf0-46af-b823-3df0fdc0868f" width="300" height="350" alt="">
 
-
-
+<br>
+websitecarbon.com 
+thegreenwebfoundation.org
 
 
 
