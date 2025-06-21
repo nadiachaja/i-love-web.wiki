@@ -144,7 +144,7 @@ print styles
 <img src="https://github.com/user-attachments/assets/f2dd9b6a-1bf0-46af-b823-3df0fdc0868f" width="300" height="350" alt="">
 
 <br>
-websitecarbon.com 
+websitecarbon.com <br>
 thegreenwebfoundation.org
 
 
