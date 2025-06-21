@@ -43,14 +43,15 @@ wat kunnen wij doen
 
 elimination vs offsetting 
 
+<br>
 
-Hoe?
+Hoe?<br>
 1 make smaller webpages (2011: 467kb -  2025: 2678kb) Danny van Kooten testen hoeveel co2 minder is als je iets weg haalt 
-niet alles is makkelijk te meten 
-SWDM 
-- data tranfer
-- carbon intensity 
-co2.js kan je inschatten hoeveel co2 je website geeft 
+niet alles is makkelijk te meten <br>
+SWDM <br>
+- data tranfer <br>
+- carbon intensity <br>
+co2.js kan je inschatten hoeveel co2 je website geeft <br>
 green web host <br>
 <img src="https://github.com/user-attachments/assets/d96f9011-543f-45f8-90bd-c061efa2e077" width="300" height="350" alt="">
 <br>
