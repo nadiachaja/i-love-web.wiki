@@ -59,7 +59,7 @@ niet zoveel img gebruiken (zo min mogelijk img)
 - blur or blurparts
 - remove some background
 - simplify img
-- use img compression 
+- use img compression <br>
 <img src="https://github.com/user-attachments/assets/8668d4db-39df-4101-86ac-ca0f18eddaff" width="300" height="350" alt="">
 
 
