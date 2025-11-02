@@ -31,4 +31,17 @@ iii) Ondersteund de argumentatie het standpunt? > worden tegenargumenten weerleg
 - Ja de voordelen zijn krachtiger dan de nadelen en kunnen snel weerlegd worden.
 
 4. 
+Voor het project Oncollaboration is Nuxt met Vue is het meest geschikte framework. <br>
+<br>
+ 
+Een voordeel van Nuxt is dat het een duidelijke mappenstructuur heeft. Hierdoor is het overzichtelijk hoe alles is opgebouwd en waar de verschillende onderdelen horen. Dit maakt het makkelijker om samen te werken in een team, omdat iedereen snel kan vinden wat hij of zij nodig heeft.<br>
+ <br>
+Daarnaast is er veel informatie en uitleg te vinden als je ergens tegenaan loopt. Zo kan je problemen/errors snel en goed oplossen.<br>
+<br>
+Ook is nuxt fijn om te werken met componenten door middel van slots. Zo kan je goed code hergebruiken en help het met overzicht te houden in het project. Daarnaast is scoped CSS handig om styling per component te gebruiken. Het v-model maakt het eenvoudig om data te koppelen aan wat de gebruiker typt, waardoor de kans op fouten kleiner wordt.<br>
+<br>
+Een nadeel bij nuxt is dat het linken tussen de pagina’s soms lastig is om het goede pad te vinden. Daarnaast kunnen de img- en svg- bestanden op verschillende plekken staan wat voor verwarring kan veroorzaken en minder overzichtelijk wordt. Ook moet je goed kijken hoe je de code neerzet zodat je geen fouten maakt.<br> 
+<br>
+Ondanks enkele kleine nadelen is Nuxt het meest geschikte framework voor Oncollaboration. De overzichtelijke mappenstructuur, goede bronnen, herbruikbare componenten, v-model en scoped CSS maakt dit een goed framework voor het project.<br> 
+ 
 
