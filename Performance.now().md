@@ -28,6 +28,20 @@
 ### Umar Hansa - Modern Performance Workflows
 <img src="https://github.com/user-attachments/assets/6a652bd7-8989-4c45-b2ea-755a8358dac7" alt="" height="400" width="300">
 
+**Timespan challenges:**
+- Repeatability: how do you re-run the recording?
+- Observability: how can you tell what happened during the recording?
+- Continuity: how to tell if you've made improvements?
+
+<img src="" alt="" height="400" width="300">
+<img src="" alt="" height="400" width="300">
+<img src="" alt="" height="400" width="300">
+<img src="" alt="" height="400" width="300">
+<img src="" alt="" height="400" width="300">
+<img src="" alt="" height="400" width="300">
+<img src="" alt="" height="400" width="300">
+<img src="" alt="" height="400" width="300">
+
 
 ### Ethan Gardner - Making Performance Allies
 <img src="https://github.com/user-attachments/assets/a35a9e5f-e454-46d6-9c01-070b8ad0967f" alt="" height="400" width="250">
