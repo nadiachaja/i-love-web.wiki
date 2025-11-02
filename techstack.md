@@ -23,10 +23,12 @@ Tegenargumenten:
 3. 
 i) Is de argumentatie inhoudelijk correct? > zijn er genoeg argumenten ‘voor’ het standpunt. 
 - ja er zijn genoeg argumenten voor en ik heb getest voor de argumenten. 
-ii) Is de argumentatie inhoudelijk voldoende uitgewerkt? > zijn er überhaupt argumenten ‘tegen’?
-- Ja er zijn argumenten tegen 
+
+ii) Is de argumentatie inhoudelijk voldoende uitgewerkt? > zijn er überhaupt argumenten ‘tegen’? 
+- Ja er zijn argumenten tegen. 
+
 iii) Ondersteund de argumentatie het standpunt? > worden tegenargumenten weerlegd.
-- Ja de voordelen zijn krachtiger dan de nadelen en kunnen snel weerlegd worden
+- Ja de voordelen zijn krachtiger dan de nadelen en kunnen snel weerlegd worden.
 
 4. 
 
