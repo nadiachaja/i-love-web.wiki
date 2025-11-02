@@ -53,7 +53,16 @@
 <img src="https://github.com/user-attachments/assets/6ae49858-47b0-4ad8-ac8f-c01fd8216598" alt="" height="400" width="300">
 <img src="https://github.com/user-attachments/assets/1e229029-7243-4c7d-8c7c-fb9ee9afa472" alt="" height="400" width="300">
 
+- SPA app, routes and data fetching 
+- basic SSR
+- SSR + data fetching 
+- server components 
 
+<img src="https://github.com/user-attachments/assets/d014608b-b35f-42a3-83b4-8f96382147b6" alt="" height="400" width="300">
+<img src="https://github.com/user-attachments/assets/6cd72c8f-7fd8-4025-beda-7fca40833431" alt="" height="400" width="300">
+<img src="https://github.com/user-attachments/assets/afad721f-f80c-4db7-83bc-c5d494fdd9d9" alt="" height="400" width="300">
+
+ 
 ### Barry Pollard - Speculations about Web Performance
 <img src="https://github.com/user-attachments/assets/3cb8b03c-e22b-4f57-ac50-6b687bf2391d" alt="" height="400" width="300"> <br>
 
@@ -80,13 +89,12 @@ prerender_until_script is vanaf januari 2026 in chrome.
 Presentatie: https://docs.google.com/presentation/d/1YZR_Oay1nzE9ujHndF-1yNkjNx2bRXy3MRNY7P5ngZA/mobilepresent?slide=id.g38c479513fd_0_0
 
 
-
 ### Vinicius Dallacquea - Devtools, AI, Insights
 <img src="https://github.com/user-attachments/assets/2e47fd35-2cb0-49a0-9b88-2a445da327c1" alt="" height="250" width="400">
 
 
 ### Rich Harris - Fine-grained everything 
 <img src="https://github.com/user-attachments/assets/7898073d-fb44-4ce8-887a-1998ef790c38" alt="" height="400" width="300">
-<img src="https://github.com/user-attachments/assets/b46f5402-825c-44a6-a1f4-62a4c644fd09" alt="" height="250" width="400">
+<img src="https://github.com/user-attachments/assets/b46f5402-825c-44a6-a1f4-62a4c644fd09" alt="" height="250" width="400"> <br>
 
-
+<img src="https://github.com/user-attachments/assets/3b05aa92-6496-4c27-8893-90e3f5070518" alt="" height="400" width="300">
