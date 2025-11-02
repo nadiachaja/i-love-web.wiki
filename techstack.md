@@ -45,3 +45,22 @@ Een nadeel bij nuxt is dat het linken tussen de pagina’s soms lastig is om het
 Ondanks enkele kleine nadelen is Nuxt het meest geschikte framework voor Oncollaboration. De overzichtelijke mappenstructuur, goede bronnen, herbruikbare componenten, v-model en scoped CSS maakt dit een goed framework voor het project.<br> 
  
 
+
+
+**Gist**
+
+11ty
+- https://gist.github.com/nadiachaja/d8ed13dfb17f45f127209cfb34e8d656
+- https://gist.github.com/nadiachaja/c86f31bcb7f8952e2ce54f7c12c59858 
+- https://gist.github.com/nadiachaja/7f7eaf6568b4606c627dd6b048d7a33e
+
+React/Next.js
+- https://gist.github.com/nadiachaja/0a1d340415d74cf1d8393f9997c6d641
+- https://gist.github.com/nadiachaja/fd317b116b7553da728933a8663ad8ee
+- https://gist.github.com/nadiachaja/919ec836ca69e045059cf108d45bf475
+
+Nuxt/Vue
+- https://gist.github.com/nadiachaja/55ed3d9c6797be37cc72e59ed0a3d390
+- https://gist.github.com/nadiachaja/206350f1e40bda265ba4cd001e783e5f
+- https://gist.github.com/nadiachaja/e4937a45a09584943272f078fe17c12b
+
