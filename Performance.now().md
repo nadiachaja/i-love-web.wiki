@@ -33,6 +33,19 @@
 <img src="https://github.com/user-attachments/assets/a35a9e5f-e454-46d6-9c01-070b8ad0967f" alt="" height="400" width="250">
 <img src="https://github.com/user-attachments/assets/106afcc2-0996-4fbc-994d-e93ae9dcfa96" alt="" height="400" width="300">
 
+**Using familiar analogies** 
+- field data
+    - peer feeback 
+    - performance reviews 
+    - things you've noticed
+
+- lab data
+   - surveys and self assessments
+
+**field data**
+- focuses on constraints ande feasibility instead of shared outcomes.
+- conversations feel transactional rather than collaborative.
+- stategic decisions move forward without my input. 
 
 ## Vrijdag 31 oktober
 
