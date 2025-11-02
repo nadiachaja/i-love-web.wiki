@@ -10,19 +10,35 @@
 
 
 ### Harry Roberts - How to think like a Performance Engineer
-<img src="https://github.com/user-attachments/assets/6983416f-8521-4cf5-a164-8642addba79d" alt="" height="400" width="300">
+<img src="https://github.com/user-attachments/assets/6983416f-8521-4cf5-a164-8642addba79d" alt="" height="400" width="300"><br>
+<img src="https://github.com/user-attachments/assets/c0b87b19-c1eb-4035-a6ee-0eb9df8e7cb5" alt="" height="300" width="350">
+<img src="https://github.com/user-attachments/assets/edfa5c5f-2950-4f10-863a-1c78311512e5" alt="" height="300" width="350">
 
 
 ### Marcy Sutton Todd - Accessibility and Performance 
-<img src="https://github.com/user-attachments/assets/2372c386-488b-40b9-93a5-bc98f491cfaa" alt="" height="400" width="300">
+<img src="https://github.com/user-attachments/assets/2372c386-488b-40b9-93a5-bc98f491cfaa" alt="" height="400" width="300"><br>
+<img src="https://github.com/user-attachments/assets/302544d3-46d3-4a9e-a999-68fb209d41a6" alt="" height="400" width="300">
+<img src="https://github.com/user-attachments/assets/e58fb2a8-6aca-4d00-83f9-aa1229fa5a8e" alt="" height="400" width="300">
 
 
 ### Michael Hladky - Big Data, Zero JS: Virtual scrolling
-<img src="https://github.com/user-attachments/assets/575250eb-615e-4b8d-b242-1951139f9e0e" alt="" height="400" width="300">
+<img src="https://github.com/user-attachments/assets/575250eb-615e-4b8d-b242-1951139f9e0e" alt="" height="400" width="300"><br>
+<img src="https://github.com/user-attachments/assets/4e88d776-b577-4c8d-8949-ec6a02c3b446" alt="" height="400" width="300">
+<img src="https://github.com/user-attachments/assets/00261dd9-f9c9-43ee-844a-1d15761ff974" alt="" height="400" width="300">
+<img src="https://github.com/user-attachments/assets/bcdafeef-c233-4237-9838-03730b549d53" alt="" height="400" width="300">
+<img src="https://github.com/user-attachments/assets/11659182-2a6d-416e-9a65-32482e4ca035" alt="" height="400" width="300">
+<img src="https://github.com/user-attachments/assets/00f28120-8684-444c-82b4-7e9d897f29d3" alt="" height="400" width="300">
+<img src="https://github.com/user-attachments/assets/a5b50f7f-e891-4a44-930b-31df9c9df396" alt="" height="400" width="300">
+<img src="https://github.com/user-attachments/assets/be44c55b-6dd4-476c-b3e9-40ecbbeda36c" alt="" height="400" width="300">
+<img src="https://github.com/user-attachments/assets/d96cefb8-6308-417e-b854-037b8dc83e22" alt="" height="400" width="300">
+<img src="https://github.com/user-attachments/assets/29593794-191e-4ac6-bde3-99b843f32a34" alt="" height="400" width="300">
+
 
 
 ### Ines Akrap - Fast, green, responsible
-<img src="https://github.com/user-attachments/assets/3a99c3b5-d4f9-401d-b701-2b5f0ed4136e" alt="" height="400" width="300">
+<img src="https://github.com/user-attachments/assets/3a99c3b5-d4f9-401d-b701-2b5f0ed4136e" alt="" height="400" width="300"> <br>
+<img src="https://github.com/user-attachments/assets/b02d8db7-4c46-429e-a446-60bb0ed1e037" alt="" height="400" width="300">
+<img src="https://github.com/user-attachments/assets/57f6a7ea-5fa5-4b1b-a348-b35a387c7df2" alt="" height="400" width="300">
 
 
 ### Umar Hansa - Modern Performance Workflows
@@ -110,6 +126,7 @@
 - server components 
 
 <img src="https://github.com/user-attachments/assets/d014608b-b35f-42a3-83b4-8f96382147b6" alt="" height="400" width="300">
+<img src="https://github.com/user-attachments/assets/d50e81b5-314a-42d6-ad21-fb06246800fc" alt="" height="400" width="300">
 <img src="https://github.com/user-attachments/assets/6cd72c8f-7fd8-4025-beda-7fca40833431" alt="" height="400" width="300">
 <img src="https://github.com/user-attachments/assets/afad721f-f80c-4db7-83bc-c5d494fdd9d9" alt="" height="400" width="300">
 
