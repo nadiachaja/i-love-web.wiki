@@ -47,6 +47,23 @@
 - conversations feel transactional rather than collaborative.
 - stategic decisions move forward without my input. 
 
+**Diagnosis:interpreting data**
+- where are the opportunities to build allies?
+- what is situationally apporpiate?
+- could a specific soft skill be part of the solution? 
+- understand why things are the way they are
+
+**Go make some allies!**
+- deliver on the soft skills
+- find common ground 
+- prioritize hight -impact improvements
+
+<img src="https://github.com/user-attachments/assets/a5d1d888-3494-4426-8810-6896ce665af1" alt="" height="400" width="300">
+<img src="https://github.com/user-attachments/assets/197ccf75-2af7-4eca-aeeb-7e7f1321cda0" alt="" height="400" width="300">
+<img src="https://github.com/user-attachments/assets/89528432-c7bf-49de-8e6c-3d8fbe85fc66" alt="" height="400" width="300">
+
+
+
 ## Vrijdag 31 oktober
 
 ### Tim Kadlec - introduction day 2 
