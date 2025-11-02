@@ -33,14 +33,14 @@
 - Observability: how can you tell what happened during the recording?
 - Continuity: how to tell if you've made improvements?
 
-<img src="" alt="" height="400" width="300">
-<img src="" alt="" height="400" width="300">
-<img src="" alt="" height="400" width="300">
-<img src="" alt="" height="400" width="300">
-<img src="" alt="" height="400" width="300">
-<img src="" alt="" height="400" width="300">
-<img src="" alt="" height="400" width="300">
-<img src="" alt="" height="400" width="300">
+<img src="https://github.com/user-attachments/assets/d77a045e-e064-4c48-ade9-3b9864fa6ddd" alt="" height="400" width="300">
+<img src="https://github.com/user-attachments/assets/778f0515-6042-4faf-9958-0d1a493bbf38" alt="" height="400" width="300">
+<img src="https://github.com/user-attachments/assets/f20e1d6c-d962-412a-85db-ae4f2fd5a893" alt="" height="400" width="300">
+<img src="https://github.com/user-attachments/assets/adda9c4c-a28f-462d-99b9-d934f0f36420" alt="" height="400" width="300">
+<img src="https://github.com/user-attachments/assets/dc243ea8-fc62-4776-b6d5-883adc723250" alt="" height="400" width="300">
+<img src="https://github.com/user-attachments/assets/0e1431ca-06e5-4322-b183-c43d8ea643dc" alt="" height="400" width="300">
+<img src="https://github.com/user-attachments/assets/4193c93b-3aa4-4354-8228-5e241fde8fed" alt="" height="400" width="300">
+<img src="https://github.com/user-attachments/assets/9cfb50d9-e48f-46b7-990a-eb2e73e4e3ac" alt="" height="400" width="300">
 
 
 ### Ethan Gardner - Making Performance Allies
