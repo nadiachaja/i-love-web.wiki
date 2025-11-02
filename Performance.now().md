@@ -37,16 +37,23 @@
 ## Vrijdag 31 oktober
 
 ### Tim Kadlec - introduction day 2 
-<img src="https://github.com/user-attachments/assets/1bdb9304-754e-4133-8698-d09f75363dae" alt="" height="400" width="300">
-
+<img src="https://github.com/user-attachments/assets/1bdb9304-754e-4133-8698-d09f75363dae" alt="" height="400" width="300"><br>
+- How efficiently & enjoyably can users accomplish the tasks they set out to complete?
+- Uncompromising quality and the pursuit of delight.
 
 ### Andy Davies - LoAF
-<img src="https://github.com/user-attachments/assets/fcc0206d-3f40-42e1-bd99-e565334b9ec3" alt="" height="400" width="300">
+<img src="https://github.com/user-attachments/assets/fcc0206d-3f40-42e1-bd99-e565334b9ec3" alt="" height="400" width="300"><br>
+<img src="https://github.com/user-attachments/assets/fd08e63b-23ab-42ff-b9a0-8fc0c04ce13f" alt="" height="400" width="300">
+<img src="https://github.com/user-attachments/assets/d2be147d-2728-4fba-9b1e-043d8293f467" alt="" height="400" width="300">
+<img src="https://github.com/user-attachments/assets/878f20f0-f363-4e4d-841e-5db5e83a3379" alt="" height="400" width="300">
+<img src="https://github.com/user-attachments/assets/f75a5edb-985d-4a5a-b81f-9b0c8439b407" alt="" height="400" width="300">
+<img src="https://github.com/user-attachments/assets/48318b2f-4ffd-4247-bbaa-ed60bcc2e4a8" alt="" height="400" width="300">
 
 
 ### Michal Mocny - Measuring Interactions ande Navigations
 <img src="https://github.com/user-attachments/assets/e28051b9-4d04-4715-b2b0-11d93f556059" alt="" height="400" width="300">
-<img src="https://github.com/user-attachments/assets/7ed4645c-6ae8-4517-bf79-ad7bfc66fcd8" alt="" height="400" width="300">
+<img src="https://github.com/user-attachments/assets/7ed4645c-6ae8-4517-bf79-ad7bfc66fcd8" alt="" height="400" width="300"> <br>
+<img src="https://github.com/user-attachments/assets/b1823ac0-2364-4247-aede-4a1e41b219a0" alt="" height="400" width="300">
 
 
 ### Nadia Makarevich - React, Rendering, Performance
