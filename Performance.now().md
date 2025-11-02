@@ -55,7 +55,30 @@
 
 
 ### Barry Pollard - Speculations about Web Performance
-<img src="https://github.com/user-attachments/assets/3cb8b03c-e22b-4f57-ac50-6b687bf2391d" alt="" height="400" width="300">
+<img src="https://github.com/user-attachments/assets/3cb8b03c-e22b-4f57-ac50-6b687bf2391d" alt="" height="400" width="300"> <br>
+
+<img src="https://github.com/user-attachments/assets/75688ad5-3bdf-4af3-9fd6-98ce7a65837c" alt="" height="400" width="300">
+<img src="https://github.com/user-attachments/assets/d14f23a3-5b03-475d-895c-f73b710933fa" alt="" height="400" width="300">
+<img src="https://github.com/user-attachments/assets/c0f5ee8a-8e4d-44a9-899d-7c9e9dd9d67b" alt="" height="400" width="300">
+<img src="https://github.com/user-attachments/assets/790ca83c-5175-4954-9366-204b1aca3256" alt="" height="400" width="300">
+<img src="https://github.com/user-attachments/assets/354d57e8-e37b-490f-ab38-c3393f8d42aa" alt="" height="400" width="300">
+<img src="https://github.com/user-attachments/assets/24a6ef29-0b87-4e64-96ca-fff21e23bcb7" alt="" height="400" width="300">
+<img src="https://github.com/user-attachments/assets/0d069d0f-504a-490a-b084-d634b8ba225d" alt="" height="400" width="300">
+<img src="https://github.com/user-attachments/assets/0ac1c42a-d01e-4631-9945-9e847e28c561" alt="" height="400" width="300">
+<img src="https://github.com/user-attachments/assets/a5cd61e6-32cf-40bc-bd8e-e9718cdcca2b" alt="" height="400" width="300">
+<img src="https://github.com/user-attachments/assets/621c377f-42f5-468a-aa65-85c5e1ef8c49" alt="" height="400" width="300">
+
+**Prerender until script:**
+- Prefetch document 
+- Start render 
+- Pause render when scripts are enhountered
+- Scripts are not executed
+- Preload scanner still fetches subresources in HTML 
+
+prerender_until_script is vanaf januari 2026 in chrome. 
+
+Presentatie: https://docs.google.com/presentation/d/1YZR_Oay1nzE9ujHndF-1yNkjNx2bRXy3MRNY7P5ngZA/mobilepresent?slide=id.g38c479513fd_0_0
+
 
 
 ### Vinicius Dallacquea - Devtools, AI, Insights
