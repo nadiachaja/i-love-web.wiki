@@ -5,7 +5,7 @@ Welk framework is het beste om te gebruiken voor je opdracht van je opdrachtgeve
 2.
 Voorargumenten:
 - **A:** v-model bij inputs en selects
-- **B:** Duidelijke componenten met <slot></slot>
+- **B:** Duidelijke componenten met `<slot></slot>`
 - **C:** Classes dynamische maken 
 - **D:** veel informatie te vinden als je ergens tegenaan loopt
 - **F:** Scoped css
