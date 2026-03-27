@@ -37,4 +37,7 @@
 - niet bouwen om te bouwen mar ook toffe dingen bouwen. 
 - LLM is niet goed om toegankelijk te maken 
 
+### VSC
+- zitten toegankelijkheid functies in 
+- screenreader laat geluidjes horen van wat je doet
 
